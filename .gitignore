@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+runs/
+yolo_dataset/
+dataset/
+train/
+valid/
+results/
+.vscode/
+.env
+.streamlit/secrets.toml
+yolov8n.pt
